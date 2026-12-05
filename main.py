@@ -27,23 +27,17 @@ def menu_principal() -> None:
         print("0. Salir")
 
         opcion = input("Seleccione una opción: ").strip()
-        print(f"DEBUG: Opción recibida = {opcion!r}")
 
         # OPCIÓN 1: CONTROL DE PRESIÓN
         if opcion == "1":
-            print("\nDEBUG 1: Opción 1 detectada.")
 
             try:
-                print("DEBUG 2: Iniciando simulación...")
 
                 historial = simular_control_presion()
 
-                print("DEBUG 3: Simulación ejecutada.")
-                print(f"DEBUG 4: Datos recibidos: {historial}")
 
                 mostrar_resultados(historial)
 
-                print("DEBUG 5: Resultados mostrados.")
 
             except Exception as error:
                 print(f"ERROR EN EL MÓDULO DE PRESIÓN: {error}")

@@ -1,0 +1,7 @@
+algoritmo,repeticion,tiempo_cpu_segundos
+original_O_N2,1,1.062500000
+original_O_N2,2,0.984375000
+original_O_N2,3,1.000000000
+optimizado_O_N,1,0.000625000
+optimizado_O_N,2,0.000781250
+optimizado_O_N,3,0.000625000

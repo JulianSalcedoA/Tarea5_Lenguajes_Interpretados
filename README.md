@@ -48,8 +48,10 @@ python -m unittest discover -s pruebas -v
 python -m pruebas.benchmark_cpu
 ```
 
-El benchmark mide tiempo de CPU del proceso mediante `time.process_time()`,
-ejecuta tres repeticiones por algoritmo y guarda las mediciones en
+El benchmark mide tiempo de CPU del proceso mediante `time.process_time_ns()`.
+Realiza tres mediciones del algoritmo original y tres del optimizado; cada
+medición optimizada agrupa 100 ejecuciones y calcula el promedio por ejecución
+para mejorar la resolución de la medición. Los resultados se guardan en
 `resultados/mediciones_cpu.csv`. Ejecútelo en el computador que se utilizará
 para la evidencia y conserve el CSV generado. No compare directamente estos
 tiempos de CPU con los 3,44 s de `%%timeit` reportados en la Tarea 4, porque
